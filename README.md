@@ -9,7 +9,7 @@ Sou estudante de Sistemas de Informação na UFVJM (Universidade Federal dos Val
 
 Atuei em uma empresa júnior, onde pude desenvolver tanto habilidades técnicas quanto interpessoais, trabalhando em equipe e lidando com projetos reais.
 
-Atualmente, estou em busca de uma oportunidade como desenvolvedor back-end, onde eu possa aplicar meus conhecimentos, evoluir profissionalmente.
+Atualmente, estou em busca de uma oportunidade como desenvolvedor back-end, onde eu possa aplicar meus conhecimentos e evoluir profissionalmente.
 <p align="left">
     <a href="https://www.linkedin.com/in/tiago-secundo-205205254/" target="_blank">
         <img 
