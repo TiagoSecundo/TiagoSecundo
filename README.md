@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Tiago Secundo
 
-**`Desenvolvedora Back End`**
+**`Desenvolvedor Back End`**
 
 👋 Sobre mim
 
